@@ -1,0 +1,179 @@
+{
+  "lean_max_span": 36,
+  "lean_placements": 1366,
+  "prior_certificate_max_span": 46,
+  "prior_total_placements": 798288,
+  "all_placements": 32279590,
+  "new_spans": [
+    {
+      "span": 47,
+      "candidates": 9366819,
+      "normalized": 23104,
+      "placements": 392768,
+      "certificates": 176272,
+      "sha256": "16fdb31633483e554f4adb39f982597b4c95398566ab2866d786a57979eba69e",
+      "bytes": 9149635,
+      "file": "golomb-span-47.tar.gz"
+    },
+    {
+      "span": 48,
+      "candidates": 10737573,
+      "normalized": 30628,
+      "placements": 490048,
+      "certificates": 220099,
+      "sha256": "46f02a730ca6456cdd6c8361564e6f485a3e70ee18967f2c4b2a94bb99689461",
+      "bytes": 11444571,
+      "file": "golomb-span-48.tar.gz"
+    },
+    {
+      "span": 49,
+      "candidates": 12271512,
+      "normalized": 46104,
+      "placements": 691560,
+      "certificates": 311145,
+      "sha256": "e710474ada9af50bd07ac81a0986aa14278cf6ea9fd651ac644c96240550e0fe",
+      "bytes": 16170858,
+      "file": "golomb-span-49.tar.gz"
+    },
+    {
+      "span": 50,
+      "candidates": 13983816,
+      "normalized": 57752,
+      "placements": 808528,
+      "certificates": 365346,
+      "sha256": "5d77ed8fc6ffc4199f7421f77554072f38d6635b86b2d704caf59d64fe835e09",
+      "bytes": 16986832,
+      "file": "golomb-span-50.tar.gz"
+    },
+    {
+      "span": 51,
+      "candidates": 15890700,
+      "normalized": 86076,
+      "placements": 1118988,
+      "certificates": 506199,
+      "sha256": "2e642c48957bec24d307f2363c46de747a1b36e41ecba23b4949ffa5fadbc79a",
+      "bytes": 23471259,
+      "file": "golomb-span-51.tar.gz"
+    },
+    {
+      "span": 52,
+      "candidates": 18009460,
+      "normalized": 107624,
+      "placements": 1291488,
+      "certificates": 585131,
+      "sha256": "7a4ca03198ee5c46ed1733cd1651e52de0977d72f78bf3e11014cb0c8c2fbf00",
+      "bytes": 27125321,
+      "file": "golomb-span-52.tar.gz"
+    },
+    {
+      "span": 53,
+      "candidates": 20358520,
+      "normalized": 152908,
+      "placements": 1681988,
+      "certificates": 762394,
+      "sha256": "5ceb9ce1aca15b281048219ff7a2fdbaaafa82cb6d0549d843f26c0374698e5f",
+      "bytes": 35202628,
+      "file": "golomb-span-53.tar.gz"
+    },
+    {
+      "span": 54,
+      "candidates": 22957480,
+      "normalized": 182274,
+      "placements": 1822740,
+      "certificates": 827829,
+      "sha256": "895b1448be064cdf2b626496c3609ee3b22d4063c52102efc03a833cffa4f979",
+      "bytes": 38172861,
+      "file": "golomb-span-54.tar.gz"
+    },
+    {
+      "span": 55,
+      "candidates": 25827165,
+      "normalized": 251426,
+      "placements": 2262834,
+      "certificates": 1029446,
+      "sha256": "7841c7213f9c368b8c5400887e485b5b897de53d705c3f43a60582ef5f0bac69",
+      "bytes": 47403008,
+      "file": "golomb-span-55.tar.gz"
+    },
+    {
+      "span": 56,
+      "candidates": 28989675,
+      "normalized": 305142,
+      "placements": 2441136,
+      "certificates": 1113989,
+      "sha256": "65cab8190ecdcb2d9cfb40f2cfaf077cf504be3427f55a93f4ab38dd7e14b55d",
+      "bytes": 51383855,
+      "file": "golomb-span-56.tar.gz"
+    },
+    {
+      "span": 57,
+      "candidates": 32468436,
+      "normalized": 414046,
+      "placements": 2898322,
+      "certificates": 1325011,
+      "sha256": "6e0da58ddf598d6265844a6e3a05f058033be961241a28ae440e5ee2582048b5",
+      "bytes": 60945394,
+      "file": "golomb-span-57.tar.gz"
+    },
+    {
+      "span": 58,
+      "candidates": 36288252,
+      "normalized": 475414,
+      "placements": 2852484,
+      "certificates": 1309260,
+      "sha256": "8f5e6b81c04ae7a737d80c9015482907e2ba2875fc31186bc1a8d8cb7cfce372",
+      "bytes": 60177661,
+      "file": "golomb-span-58.tar.gz"
+    },
+    {
+      "span": 59,
+      "candidates": 40475358,
+      "normalized": 642990,
+      "placements": 3214950,
+      "certificates": 1480862,
+      "sha256": "fb7ec2d2faab8a10cd4afd71d152e08d3ebac2bb741c43943a2b2aaeb960569a",
+      "bytes": 67867260,
+      "file": "golomb-span-59.tar.gz"
+    },
+    {
+      "span": 60,
+      "candidates": 45057474,
+      "normalized": 740898,
+      "placements": 2963592,
+      "certificates": 1373706,
+      "sha256": "2dc4db7741b716a6dcf10969ebe052c7a3dfdfbf2a40b50fa3d4f42aae88c381",
+      "bytes": 63186768,
+      "file": "golomb-span-60.tar.gz"
+    },
+    {
+      "span": 61,
+      "candidates": 50063860,
+      "normalized": 973128,
+      "placements": 2919384,
+      "certificates": 1364574,
+      "sha256": "b333cac7978cacc8c7335ddefb9dd6ad2a08f7a552f6913f5979fcc23eacae89",
+      "bytes": 62403943,
+      "file": "golomb-span-61.tar.gz"
+    },
+    {
+      "span": 62,
+      "candidates": 55525372,
+      "normalized": 1093950,
+      "placements": 2187900,
+      "certificates": 1041514,
+      "sha256": "b9d162bae9164de12c7d751b07b18d810eaa1e41157b665285b62fa9e3da15c8",
+      "bytes": 47296994,
+      "file": "golomb-span-62.tar.gz"
+    },
+    {
+      "span": 63,
+      "candidates": 61474519,
+      "normalized": 1442592,
+      "placements": 1442592,
+      "certificates": 721296,
+      "sha256": "2e11330cd98d84622320eaf9fcd29e4969cd0ae0860afca43b9177b1003fb412",
+      "bytes": 31939401,
+      "file": "golomb-span-63.tar.gz"
+    }
+  ]
+}

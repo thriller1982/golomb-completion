@@ -1,0 +1,9 @@
+.lake/
+.proof-build/
+.proof-build.lock
+__pycache__/
+
+# Release-only evidence; never add these to Git.
+golomb-release-assets-2026-12-06/
+golomb-span-*.tar.gz
+golomb-completion-source-*.tar.gz

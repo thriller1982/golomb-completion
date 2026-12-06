@@ -1,0 +1,22 @@
+g++ (Debian 14.2.0-19) 14.2.0
+unpruned 53524680 input shapes 40814 placements 796922 certificate lines 111802 window placements 398461 missing 0 contiguous_through 46
+FULL_WINDOW_AUDIT_OK
+unpruned 9366819 input shapes 23104 placements 392768 certificate lines 176272 window placements 196384 missing 0 contiguous_through 47
+unpruned 10737573 input shapes 30628 placements 490048 certificate lines 220099 window placements 245024 missing 0 contiguous_through 48
+unpruned 12271512 input shapes 46104 placements 691560 certificate lines 311145 window placements 345780 missing 0 contiguous_through 49
+unpruned 13983816 input shapes 57752 placements 808528 certificate lines 365346 window placements 404264 missing 0 contiguous_through 50
+unpruned 15890700 input shapes 86076 placements 1118988 certificate lines 506199 window placements 559494 missing 0 contiguous_through 51
+unpruned 18009460 input shapes 107624 placements 1291488 certificate lines 585131 window placements 645744 missing 0 contiguous_through 52
+unpruned 20358520 input shapes 152908 placements 1681988 certificate lines 762394 window placements 840994 missing 0 contiguous_through 53
+unpruned 22957480 input shapes 182274 placements 1822740 certificate lines 827829 window placements 911370 missing 0 contiguous_through 54
+unpruned 25827165 input shapes 251426 placements 2262834 certificate lines 1029446 window placements 1131417 missing 0 contiguous_through 55
+unpruned 28989675 input shapes 305142 placements 2441136 certificate lines 1113989 window placements 1220568 missing 0 contiguous_through 56
+unpruned 32468436 input shapes 414046 placements 2898322 certificate lines 1325011 window placements 1449161 missing 0 contiguous_through 57
+unpruned 36288252 input shapes 475414 placements 2852484 certificate lines 1309260 window placements 1426242 missing 0 contiguous_through 58
+unpruned 40475358 input shapes 642990 placements 3214950 certificate lines 1480862 window placements 1607475 missing 0 contiguous_through 59
+unpruned 45057474 input shapes 740898 placements 2963592 certificate lines 1373706 window placements 1481796 missing 0 contiguous_through 60
+unpruned 50063860 input shapes 973128 placements 2919384 certificate lines 1364574 window placements 1459692 missing 0 contiguous_through 61
+unpruned 55525372 input shapes 1093950 placements 2187900 certificate lines 1041514 window placements 1093950 missing 0 contiguous_through 62
+unpruned 61474519 input shapes 1442592 placements 1442592 certificate lines 721296 window placements 721296 missing 0 contiguous_through 63
+PACKAGED_CPP_REPLAY_OK spans=37..63 placements=32278224 missing=0
+STATUS=0

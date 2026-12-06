@@ -1,0 +1,88 @@
+/root/.golomb-toolchain-20261206/lean-4.14.0-linux/bin/lean
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+/root/.golomb-toolchain-20261206/node-v22.20.0-linux-x64/bin/node
+[2026-12-06T04:37:47+00:00] Certificates.lean
+real 0.99
+user 0.88
+sys 0.04
+[2026-12-06T04:37:48+00:00] Golomb/Core.lean
+real 1.03
+user 0.12
+sys 0.06
+[2026-12-06T04:37:49+00:00] Golomb/Check.lean
+real 0.47
+user 0.33
+sys 0.06
+[2026-12-06T04:37:49+00:00] Golomb/Placements.lean
+real 0.23
+user 0.12
+sys 0.05
+[2026-12-06T04:37:49+00:00] Golomb/NormalizedSearch.lean
+real 1.04
+user 0.89
+sys 0.08
+[2026-12-06T04:37:51+00:00] Golomb/CoverageCore.lean
+real 0.25
+user 0.12
+sys 0.06
+[2026-12-06T04:37:51+00:00] Golomb/VerifiedBank/Block0.lean
+real 194.03
+user 189.26
+sys 4.31
+[2026-12-06T04:41:30+00:00] Golomb/VerifiedBank/Block1.lean
+real 190.73
+user 186.17
+sys 4.19
+[2026-12-06T04:45:11+00:00] Golomb/VerifiedBank/Block2.lean
+real 195.82
+user 190.26
+sys 5.29
+[2026-12-06T04:48:42+00:00] Golomb/VerifiedBank/Block3.lean
+real 201.00
+user 194.92
+sys 5.90
+[2026-12-06T04:52:03+00:00] Golomb/VerifiedBank/Block4.lean
+real 194.42
+user 188.04
+sys 6.22
+[2026-12-06T04:55:17+00:00] Golomb/VerifiedBank/Block5.lean
+real 192.17
+user 187.80
+sys 4.17
+[2026-12-06T04:58:29+00:00] Golomb/VerifiedBank.lean
+real 0.55
+user 0.22
+sys 0.06
+[2026-12-06T04:58:30+00:00] Golomb/Cover0.lean
+real 60.09
+user 58.50
+sys 1.49
+[cached] Golomb/Cover1.lean
+[cached] Golomb/Cover2.lean
+[cached] Golomb/Cover3.lean
+[cached] Golomb/Cover4.lean
+[cached] Golomb/Cover5.lean
+[cached] Golomb/Cover6.lean
+[cached] Golomb/Cover7.lean
+[cached] Golomb/Cover8.lean
+[cached] Golomb/Cover9.lean
+[cached] Golomb/Cover10.lean
+[cached] Golomb/Cover11.lean
+[2026-12-06T04:59:30+00:00] Golomb/Coverage.lean
+real 0.88
+user 0.45
+sys 0.06
+[2026-12-06T04:59:31+00:00] Golomb.lean
+'Golomb.short_ruler_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 0.93
+user 0.29
+sys 0.07
+'Golomb.short_ruler_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Golomb.short_ruler_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  tested: 8347680,
+  normalizedBySpan: { '34': 2, '35': 18, '36': 28 },
+  placements: 1366,
+  bases: 24
+}
+GOLOMB_VERIFY_COMPLETE

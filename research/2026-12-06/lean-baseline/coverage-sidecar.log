@@ -1,0 +1,24 @@
+[2026-12-06T04:47:26+00:00] sidecar Golomb/Cover11.lean (address-space max 3 GiB)
+[2026-12-06T04:48:20+00:00] sidecar verified Golomb/Cover11.lean
+[2026-12-06T04:48:20+00:00] sidecar Golomb/Cover10.lean (address-space max 3 GiB)
+[2026-12-06T04:49:14+00:00] sidecar verified Golomb/Cover10.lean
+[2026-12-06T04:49:14+00:00] sidecar Golomb/Cover9.lean (address-space max 3 GiB)
+[2026-12-06T04:50:08+00:00] sidecar verified Golomb/Cover9.lean
+[2026-12-06T04:50:08+00:00] sidecar Golomb/Cover8.lean (address-space max 3 GiB)
+[2026-12-06T04:51:03+00:00] sidecar verified Golomb/Cover8.lean
+[2026-12-06T04:51:03+00:00] sidecar Golomb/Cover7.lean (address-space max 3 GiB)
+[2026-12-06T04:52:00+00:00] sidecar verified Golomb/Cover7.lean
+[2026-12-06T04:52:00+00:00] sidecar Golomb/Cover6.lean (address-space max 3 GiB)
+[2026-12-06T04:52:57+00:00] sidecar verified Golomb/Cover6.lean
+[2026-12-06T04:52:57+00:00] sidecar Golomb/Cover5.lean (address-space max 3 GiB)
+[2026-12-06T04:53:57+00:00] sidecar verified Golomb/Cover5.lean
+[2026-12-06T04:53:57+00:00] sidecar Golomb/Cover4.lean (address-space max 3 GiB)
+[2026-12-06T04:55:03+00:00] sidecar verified Golomb/Cover4.lean
+[2026-12-06T04:55:03+00:00] sidecar Golomb/Cover3.lean (address-space max 3 GiB)
+[2026-12-06T04:55:57+00:00] sidecar verified Golomb/Cover3.lean
+[2026-12-06T04:55:57+00:00] sidecar Golomb/Cover2.lean (address-space max 3 GiB)
+[2026-12-06T04:56:52+00:00] sidecar verified Golomb/Cover2.lean
+[2026-12-06T04:56:52+00:00] sidecar Golomb/Cover1.lean (address-space max 3 GiB)
+[2026-12-06T04:57:46+00:00] sidecar verified Golomb/Cover1.lean
+[2026-12-06T04:57:46+00:00] sidecar Golomb/Cover0.lean (address-space max 3 GiB)
+[2026-12-06T04:58:43+00:00] sidecar verified Golomb/Cover0.lean

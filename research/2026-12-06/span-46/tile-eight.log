@@ -1,0 +1,12 @@
+tile-eight.cpp: In function ‘int main()’:
+tile-eight.cpp:50:4: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   50 |    for(int j=1;j<K;j++)shifts.push_back(8*j);yes=true;
+      |    ^~~
+tile-eight.cpp:50:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   50 |    for(int j=1;j<K;j++)shifts.push_back(8*j);yes=true;
+      |                                              ^~~
+TILING 72 NO origin rulers enumerated 47520 difference masks 2952 clique nodes 28715
+TILING 80 NO origin rulers enumerated 743296 difference masks 46128 clique nodes 824398
+TILING 88 YES origin rulers enumerated 0 difference masks 0 clique nodes 0
+TILE 0 1 10 15 21 28 51 54 OFFSETS 8 16 24 32 40 48 56 64 72 80 0
+STATUS=0

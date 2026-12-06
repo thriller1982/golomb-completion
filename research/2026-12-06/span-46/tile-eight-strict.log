@@ -1,0 +1,4 @@
+TILING 88 NO origin rulers enumerated 2570240 difference masks 160620 clique nodes 5030936
+TILING 96 YES origin rulers enumerated 0 difference masks 0 clique nodes 0
+TILE 0 1 3 10 15 28 54 77 OFFSETS 8 16 24 32 40 48 56 64 72 80 88 0
+STATUS=0

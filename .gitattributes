@@ -1,0 +1,15 @@
+* text=auto
+*.sh text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+research/2026-12-06/lean-baseline/** -text
+research/2026-12-06/round-2/final-linear/golomb-final-manifest.json -text
+research/2026-12-06/round-2/final-linear/golomb-final-independent-audit.log -text
+research/2026-12-06/round-2/final-linear/finalize-full.log -text
+research/2026-12-06/span-46/cert-38.txt -text
+research/2026-12-06/span-46/cert-hall-39-46.txt -text
+*.tar.gz -text
+*.pdf -text
+docs/release-cpp-replay.log -text
+research/2026-12-06/round-2/final-linear/audit-windows.cpp -text
+research/2026-12-06/round-2/linear-kit/audit-one.cpp -text

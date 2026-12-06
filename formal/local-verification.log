@@ -1,0 +1,26 @@
+Release preparation: 2026-12-06 UTC
+Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)
+
+Repo root: lean -j 1 -M 1024 --trust=0 -DwarningAsError=true formal/Witnesses.lean
+'GolombRelease.h78_construction' depends on axioms: [propext, Quot.sound]
+'GolombRelease.seven_folded_parts_and_ordinary_residual' depends on axioms: [propext, Quot.sound]
+'GolombRelease.folded_translate_construction_88' depends on axioms: [propext, Quot.sound]
+'GolombRelease.strict_translate_construction_96' depends on axioms: [propext, Quot.sound]
+EXIT 0
+
+Baseline directory (with source-matched historical dependency cache):
+lean -j 1 -M 1024 --trust=0 -DwarningAsError=true Golomb.lean
+'Golomb.short_ruler_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0
+
+node --max-old-space-size=512 audit.mjs
+{
+  tested: 8347680,
+  normalizedBySpan: { '34': 2, '35': 18, '36': 28 },
+  placements: 1366,
+  bases: 24
+}
+EXIT 0
+
+Separate byte comparison: 37 baseline archive members matched.
+Baseline archive SHA-256: 2e37ad2889049a806d75a05f09b7e624018a973e4c27b3e661bcf0e0559875e3

@@ -1,0 +1,12 @@
+37 shapes 96 placements 2592 uncovered 0 complete-shapes 96
+38 shapes 182 placements 4732 uncovered 0 complete-shapes 182
+39 shapes 384 placements 9600 uncovered 0 complete-shapes 384
+40 shapes 758 placements 18192 uncovered 0 complete-shapes 758
+41 shapes 1526 placements 35098 uncovered 0 complete-shapes 1526
+42 shapes 2204 placements 48488 uncovered 0 complete-shapes 2204
+43 shapes 4310 placements 90510 uncovered 0 complete-shapes 4310
+44 shapes 6388 placements 127760 uncovered 0 complete-shapes 6388
+45 shapes 10562 placements 200678 uncovered 0 complete-shapes 10562
+46 shapes 14404 placements 259272 uncovered 0 complete-shapes 14404
+unpruned 53524680 input shapes 40814 placements 796922 certificate lines 111802 window placements 398461 missing 0 contiguous_through 46
+FULL_WINDOW_AUDIT_OK

@@ -1,0 +1,7 @@
+name = "golomb-completion"
+version = "0.1.0"
+defaultTargets = ["Golomb"]
+
+[[lean_lib]]
+name = "Golomb"
+roots = ["Certificates", "Golomb"]
