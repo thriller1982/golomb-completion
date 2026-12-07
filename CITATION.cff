@@ -3,6 +3,7 @@ message: "If you use this work, please cite this repository or the matching arch
 title: "Golomb ruler completion and cyclic tiling certificates"
 authors:
   - name: "thriller1982"
+    orcid: https://orcid.org/0009-0005-9968-512X
     website: "https://github.com/thriller1982"
 repository-code: "https://github.com/thriller1982/golomb-completion"
 type: software

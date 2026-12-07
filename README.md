@@ -41,3 +41,7 @@ The two reports give the same statements and evidence boundaries. Hashes establi
 ## 署名与许可 / Attribution and licensing
 
 Author and maintainer / 作者与维护者：[thriller1982](https://github.com/thriller1982)。代码：[MIT](LICENSE)。报告、文档和证书数据：[CC BY 4.0](LICENSE-DATA)。Citation metadata: [CITATION.cff](CITATION.cff).
+
+## How to cite
+
+**thriller1982** ([ORCID 0009-0005-9968-512X](https://orcid.org/0009-0005-9968-512X)). Cite the archived version via [DOI 10.5281/zenodo.24887855](https://doi.org/10.5281/zenodo.24887855) or use [CITATION.cff](CITATION.cff).
